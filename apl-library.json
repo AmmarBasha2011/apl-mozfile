@@ -1,0 +1,20 @@
+{
+  "name": "mozfile",
+  "package": "mozfile",
+  "version": "1.0.0",
+  "title": "مكتبة mozfile — مكتبة mozfile للغة APL للغة APL",
+  "description": "مكتبة mozfile للغة APL. كلمات عربية للغة APL تلف حزمة mozfile.",
+  "entry": "mozfile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mozfile"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mozfile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mozfile"
+}
