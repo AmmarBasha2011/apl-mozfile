@@ -3,7 +3,7 @@
  "package": "mozfile",
  "version": "1.0.0",
  "title": "مكتبة mozfile للغة APL",
- "description": "مكتبة mozfile للغة APL. كلمات عربية للغة APL تلف حزمة mozfile.",
+ "description": "أدوات ملفات لاختبارات موزيلا بأسماء عربية: قراءة JSON وكتابته.",
  "entry": "mozfile_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
